@@ -5,11 +5,11 @@ Autofac                                                      8.0.0              
 Autofac.Extensions.DependencyInjection                       9.0.0                  dotnet                  
 BencodeNET                                                   4.0.0                  dotnet  (+1 duplicate)  
 CommandLineParser                                            2.9.1                  dotnet  (+1 duplicate)  
-DateTimeRoutines                                             0.25.56                dotnet  (+1 duplicate)  
+DateTimeRoutines                                             0.25.57                dotnet  (+1 duplicate)  
 DotNet4.SocksProxy                                           1.4.0.1                dotnet  (+1 duplicate)  
 FlareSolverrSharp                                            4.0.0                  dotnet  (+1 duplicate)  
-Jackett.Common                                               0.25.56                dotnet  (+1 duplicate)  
-JackettUpdater                                               0.25.56                dotnet                  
+Jackett.Common                                               0.25.57                dotnet  (+1 duplicate)  
+JackettUpdater                                               0.25.57                dotnet                  
 Microsoft.AspNetCore.Http                                    2.3.14                 dotnet                  
 Microsoft.AspNetCore.Http.Abstractions                       2.3.13                 dotnet                  
 Microsoft.AspNetCore.Http.Features                           2.3.12                 dotnet                  
@@ -58,7 +58,7 @@ curl                                                         8.23.0-r0          
 findutils                                                    4.10.0-r1              apk                     
 icu-data-full                                                78.1-r0                apk                     
 icu-libs                                                     78.1-r0                apk                     
-jackett                                                      0.25.56                dotnet                  
+jackett                                                      0.25.57                dotnet                  
 jq                                                           1.8.2-r0               apk                     
 libapk                                                       3.0.9-r0               apk                     
 libattr                                                      2.5.2-r2               apk                     
@@ -87,10 +87,10 @@ readline                                                     8.3.3-r1           
 runtimepack.Microsoft.AspNetCore.App.Runtime.linux-musl-x64  10.0.15                dotnet                  
 runtimepack.Microsoft.NETCore.App.Runtime.linux-musl-x64     10.0.15                dotnet  (+1 duplicate)  
 scanelf                                                      1.3.9-r1               apk                     
-shadow                                                       4.18.0-r1              apk                     
+shadow                                                       4.20.4-r0              apk                     
 skalibs-libs                                                 2.15.0.0-r0            apk                     
 ssl_client                                                   1.37.0-r31             apk                     
 tzdata                                                       2026f-r0               apk                     
 utmps-libs                                                   0.1.3.3-r0             apk                     
 zlib                                                         1.4-r0                 apk                     
-zstd-libs                                                    1.5.7-r2               apk                     
+zstd-libs                                                    1.6.0-r1               apk                     
