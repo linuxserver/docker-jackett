@@ -5,11 +5,11 @@ Autofac                                                      8.0.0              
 Autofac.Extensions.DependencyInjection                       9.0.0                  dotnet                  
 BencodeNET                                                   4.0.0                  dotnet  (+1 duplicate)  
 CommandLineParser                                            2.9.1                  dotnet  (+1 duplicate)  
-DateTimeRoutines                                             0.25.89                dotnet  (+1 duplicate)  
+DateTimeRoutines                                             0.25.97                dotnet  (+1 duplicate)  
 DotNet4.SocksProxy                                           1.4.0.1                dotnet  (+1 duplicate)  
 FlareSolverrSharp                                            4.0.0                  dotnet  (+1 duplicate)  
-Jackett.Common                                               0.25.89                dotnet  (+1 duplicate)  
-JackettUpdater                                               0.25.89                dotnet                  
+Jackett.Common                                               0.25.97                dotnet  (+1 duplicate)  
+JackettUpdater                                               0.25.97                dotnet                  
 Microsoft.AspNetCore.Http                                    2.3.14                 dotnet                  
 Microsoft.AspNetCore.Http.Abstractions                       2.3.13                 dotnet                  
 Microsoft.AspNetCore.Http.Features                           2.3.12                 dotnet                  
@@ -41,11 +41,11 @@ alpine-baselayout                                            3.7.2-r1           
 alpine-baselayout-data                                       3.7.2-r1               apk                     
 alpine-keys                                                  2.6-r0                 apk                     
 alpine-release                                               3.24.4-r0              apk                     
-apk-tools                                                    3.0.9-r0               apk                     
+apk-tools                                                    3.0.11-r0              apk                     
 bash                                                         5.3.9-r1               apk                     
 brotli-libs                                                  1.2.1-r0               apk                     
-busybox                                                      1.37.0-r31             apk                     
-busybox-binsh                                                1.37.0-r31             apk                     
+busybox                                                      1.37.0-r32             apk                     
+busybox-binsh                                                1.37.0-r32             apk                     
 c-ares                                                       1.34.9-r0              apk                     
 ca-certificates                                              20261020-r0            apk                     
 ca-certificates-bundle                                       20261020-r0            apk                     
@@ -58,12 +58,12 @@ curl                                                         8.23.0-r0          
 findutils                                                    4.10.0-r1              apk                     
 icu-data-full                                                78.1-r0                apk                     
 icu-libs                                                     78.1-r0                apk                     
-jackett                                                      0.25.89                dotnet                  
+jackett                                                      0.25.97                dotnet                  
 jq                                                           1.8.2-r0               apk                     
-libapk                                                       3.0.9-r0               apk                     
+libapk                                                       3.0.11-r0              apk                     
 libattr                                                      2.5.2-r2               apk                     
 libbsd                                                       0.12.2-r0              apk                     
-libcrypto3                                                   3.5.9-r1               apk                     
+libcrypto3                                                   3.5.10-r0              apk                     
 libcurl                                                      8.23.0-r0              apk                     
 libgcc                                                       15.2.0-r5              apk                     
 libidn2                                                      2.3.8-r0               apk                     
@@ -72,7 +72,7 @@ libmd                                                        1.2.0-r0           
 libncursesw                                                  6.6_p20260516-r0       apk                     
 libproc2                                                     4.0.6-r0               apk                     
 libpsl                                                       0.21.5-r3              apk                     
-libssl3                                                      3.5.9-r1               apk                     
+libssl3                                                      3.5.10-r0              apk                     
 libstdc++                                                    15.2.0-r5              apk                     
 libunistring                                                 1.4.2-r0               apk                     
 linux-pam                                                    1.7.1-r2               apk                     
@@ -89,7 +89,7 @@ runtimepack.Microsoft.NETCore.App.Runtime.linux-musl-x64     10.0.15            
 scanelf                                                      1.3.9-r1               apk                     
 shadow                                                       4.20.4-r0              apk                     
 skalibs-libs                                                 2.15.0.0-r0            apk                     
-ssl_client                                                   1.37.0-r31             apk                     
+ssl_client                                                   1.37.0-r32             apk                     
 tzdata                                                       2026f-r0               apk                     
 utmps-libs                                                   0.1.3.3-r0             apk                     
 zlib                                                         1.4-r0                 apk                     
